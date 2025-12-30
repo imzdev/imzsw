@@ -1,0 +1,207 @@
+:root {
+    --bg-color: #050505;
+    --card-bg: #0f0f0f;
+    --primary: #ff3131;
+    --secondary: #00ff88;
+    --text: #ffffff;
+    --gray: #888888;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2rem;
+    letter-spacing: 2px;
+}
+
+header h1 span { color: var(--primary); }
+
+.avatar-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.avatar {
+    width: 120px;          /* Tamaño del círculo */
+    height: 120px;
+    border-radius: 50%;    /* Hace la foto circular */
+    object-fit: cover;     /* Evita que la foto se deforme */
+    border: 3px solid var(--primary); /* Borde rojo neón */
+    box-shadow: 0 0 15px rgba(255, 49, 49, 0.5); /* Brillo motivacional */
+}
+
+.subtitle {
+    color: var(--gray);
+    font-size: 0.8rem;
+    margin-top: 5px;
+}
+
+/* Selectores */
+.selector-area {
+    margin-bottom: 20px;
+    background: var(--card-bg);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    background: #1a1a1a;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.session-selector {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.session-selector button {
+    padding: 10px;
+    background: #222;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.active-session {
+    background: var(--primary) !important;
+    font-weight: bold;
+}
+
+/* Sección de Preparación y Combos */
+.prep-section {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border-left: 4px solid var(--primary);
+}
+
+textarea {
+    width: 100%;
+    height: 60px;
+    background: #1a1a1a;
+    color: white;
+    border: 1px solid #333;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.combos-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+@media (min-width: 600px) {
+    .combos-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+.combos-grid input {
+    background: #1a1a1a;
+    border: 1px solid #333;
+    padding: 10px;
+    color: var(--secondary);
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* Tabla de Ejercicios */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card-bg);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+th {
+    background: #1a1a1a;
+    color: var(--primary);
+    padding: 15px 10px;
+    font-size: 0.8rem;
+    text-align: left;
+}
+
+td {
+    padding: 15px 10px;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+td strong { display: block; font-size: 0.9rem; }
+td small { color: var(--gray); font-size: 0.7rem; }
+
+input[type="number"] {
+    width: 45px;
+    background: #222;
+    border: 1px solid #444;
+    color: var(--secondary);
+    padding: 5px;
+    text-align: center;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* Botones de Acción */
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+button#finishBtn, button#exportPdfBtn {
+    width: 100%;
+    padding: 15px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.btn-monthly {
+    background: transparent;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-monthly:hover {
+    background: var(--primary);
+    color: white;
+}

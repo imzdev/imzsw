@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Front Lever Tracker - @imzsw</title>
+    <link rel="icon" type="image/JPG" href="img/a1.JPG">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>FRONT LEVER <span>TRACKER</span></h1>
+            <p class="subtitle">SISTEMA DE ENTRENAMIENTO</p>
+        <div class="avatar-container">
+                <img src="img/a1.JPG" alt="Avatar Motivación" class="avatar">
+        </div>
+        </header>
+
+        <section class="selector-area">
+            <label for="weekSelect">SELECCIONA SEMANA:</label>
+            <select id="weekSelect">
+                <option value="">-- Seleccionar --</option>
+                <option value="1">Semana 1 - Ajuste</option>
+                <option value="2">Semana 2 - Carga</option>
+                <option value="3">Semana 3 - Impacto</option>
+                <option value="4">Semana 4 - Supercompensación</option>
+            </select>
+        </section>
+
+        <div class="session-selector">
+            </div>
+
+        <div id="routine">
+            </div>
+
+        <div class="actions">
+            <button id="exportPdfBtn" style="display:none;">
+                📄 REPORTE SEMANAL
+            </button>
+            <button id="exportMonthlyBtn" class="btn-monthly">
+                📊 REPORTE MENSUAL (FULL)
+            </button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
